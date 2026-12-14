@@ -14,18 +14,17 @@ default (or your system's choice), with one button to switch between dark and li
 
 **Export mode** adds checkboxes: pick the criteria you need, then export the
 selection from the Export tab as a tagged PDF, an HTML page, CSV or JSON (choose
-what each entry contains, the language and a title; never the commercial audit
-content). Each criterion also has its own page: `?sc=2.4.11` (add `&lang=en`).
+what each entry contains, the language and a title). Each criterion also has its own page: `?sc=2.4.11` (add `&lang=en`).
 The **criterion of the week** changes every Monday (America/Toronto), in the same
 order as on the Vesper Lab blog.
 
 The **PDF** comes from the browser's print window ("Save as PDF"). Observed on
 current versions: Chrome and Edge write a tagged PDF (headings, language, no
 bookmarks); Firefox writes a tagged PDF with bookmarks but no language; Safari
-has not been checked. The HTML export remains the most robust format.
+has not been checked (yet, I'm open to feedback). The HTML export remains the most robust format.
 
 The page also carries an **install card for Sonar**, the same reference as a
-floating overlay you can open on any page you are auditing.
+floating overlay you can open on any page you are auditing. Also available in the [Vesper Toolkit](https://toolkit.vesperlab.dev/).
 
 ### Deployment
 
@@ -84,18 +83,18 @@ le choix de votre système), avec un bouton pour passer du sombre au clair.
 Le **mode export** révèle des cases à cocher : choisissez les critères voulus,
 puis exportez la sélection depuis l'onglet Export en PDF balisé, en page HTML,
 en CSV ou en JSON (vous choisissez le contenu de chaque entrée, la langue et un
-titre ; jamais le contenu d'audit commercial). Chaque critère a aussi sa propre
+titre). Chaque critère a aussi sa propre
 page : `?sc=2.4.11` (ajoutez `&lang=fr`). Le **critère de la semaine** change
 chaque lundi (America/Toronto), dans le même ordre que sur le blog de Vesper Lab.
 
 Le **PDF** vient de la fenêtre d'impression du navigateur (« Enregistrer au
 format PDF »). Observé sur les versions actuelles : Chrome et Edge écrivent un
 PDF balisé (titres, langue, sans signets) ; Firefox écrit un PDF balisé avec
-signets mais sans langue ; Safari n'a pas été vérifié. L'export HTML reste le
+signets mais sans langue ; Safari n'a pas été vérifié (pour le moment, ouverte aux retours). L'export HTML reste le
 format le plus robuste.
 
 La page porte aussi une **carte d'installation pour Sonar**, le même référentiel
-en surcouche flottante, à ouvrir sur n'importe quelle page auditée.
+en surcouche flottante, à ouvrir sur n'importe quelle page auditée. Aussi disponible dans le [Vesper Toolkit](https://toolkit.vesperlab.dev/)
 
 ### Déploiement
 
