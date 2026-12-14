@@ -645,7 +645,7 @@
     return lines.length - 1;
   }
 
-  // JSON à importer dans Auditor. Schéma provisoire (à confirmer avec l'import d'Auditor) :
+  // JSON des critères retenus (données de référence, pas un format d'import d'Auditor). Schéma :
   // { source, schema, generated, language, title, criteria: [ ... ] }.
   function exportJson() {
     var lang = exportLang();

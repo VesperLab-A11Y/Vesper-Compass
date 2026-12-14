@@ -102,7 +102,6 @@
     "fmtCsv": "CSV",
     "fmtCsvNote": "spreadsheet",
     "fmtJson": "JSON",
-    "fmtJsonNote": "to import into Auditor",
     "optContent": "Content of each entry",
     "optContentHint": "The identifier, name and level are always exported.",
     "optTags": "Who it affects",

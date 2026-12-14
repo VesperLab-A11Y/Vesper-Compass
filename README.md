@@ -78,12 +78,21 @@ SGQRI 008 3.0 québécois.
 
 Page unique, statique, sans dépendance ni étape de build. **Bilingue français /
 anglais** : la bascule traduit aussi le contenu, pas seulement l'interface.
-Polices auto-hébergées, **aucune requête tierce**. Thème sombre par défaut, avec
-une bascule Système / Sombre / Clair.
+Polices auto-hébergées, **aucune requête tierce**. Thème sombre par défaut (ou
+le choix de votre système), avec un bouton pour passer du sombre au clair.
 
-Le **mode rapport** révèle des cases à cocher : choisir les critères retenus pour
-un audit, puis exporter la sélection en CSV ou PDF (les couches grand public
-seulement, jamais le contenu d'audit commercial).
+Le **mode export** révèle des cases à cocher : choisissez les critères voulus,
+puis exportez la sélection depuis l'onglet Export en PDF balisé, en page HTML,
+en CSV ou en JSON (vous choisissez le contenu de chaque entrée, la langue et un
+titre ; jamais le contenu d'audit commercial). Chaque critère a aussi sa propre
+page : `?sc=2.4.11` (ajoutez `&lang=fr`). Le **critère de la semaine** change
+chaque lundi (America/Toronto), dans le même ordre que sur le blog de Vesper Lab.
+
+Le **PDF** vient de la fenêtre d'impression du navigateur (« Enregistrer au
+format PDF »). Observé sur les versions actuelles : Chrome et Edge écrivent un
+PDF balisé (titres, langue, sans signets) ; Firefox écrit un PDF balisé avec
+signets mais sans langue ; Safari n'a pas été vérifié. L'export HTML reste le
+format le plus robuste.
 
 La page porte aussi une **carte d'installation pour Sonar**, le même référentiel
 en surcouche flottante, à ouvrir sur n'importe quelle page auditée.
@@ -107,11 +116,14 @@ python3 -m http.server 8000
 | Chemin | Rôle |
 |---|---|
 | `index.html` | Structure de la page, clés `data-i18n`, carte d'installation Sonar |
-| `style.css` | Jetons du design system Vesper Lab V2 (recopiés de Vesper Library) + styles + `@media print` |
-| `app.js` | i18n, recherche / filtre, fiches critère, mode rapport, export CSV / PDF, thème |
+| `style.css` | Styles de Compass + `@media print` (les jetons sont dans `assets/tokens.css`) |
+| `assets/tokens.css` | Jetons de design, copiés tels quels de `vesperlab-website/styles/tokens.css`. Ne pas modifier ici. |
+| `assets/vesper-nav/` | En-tête partagé de Vesper Lab (logo, navigation, langue, thème), généré par `~/Desktop/vesper-nav`. Ne pas modifier ici. |
+| `assets/compass-rotation.json` | Ordre du critère de la semaine, copié du site (`node scripts/check-rotation.mjs`) |
+| `app.js` | i18n, recherche / filtre, fiches critère, page d'un seul critère, mode export, export PDF / HTML / CSV / JSON |
 | `i18n/fr.json`, `i18n/en.json` | Texte d'interface, noms de principes, libellés de handicap |
 | `assets/wcag22-public.json` | Les 87 critères, générés depuis la base partagée (sans `erreur_type` / `impact_client`) |
-| `assets/fonts/` | Noto Serif / Sans en `.woff2` auto-hébergés |
+| `assets/fonts/` | Noto Serif / Sans en `.woff2` auto-hébergées |
 | `assets/` | Logo, favicons |
 
 Le fichier des critères est une copie de celui que sert

@@ -102,7 +102,6 @@
     "fmtCsv": "CSV",
     "fmtCsvNote": "tableur",
     "fmtJson": "JSON",
-    "fmtJsonNote": "à importer dans Auditor",
     "optContent": "Contenu de chaque fiche",
     "optContentHint": "L'identifiant, le nom et le niveau sont toujours exportés.",
     "optTags": "Publics concernés",
